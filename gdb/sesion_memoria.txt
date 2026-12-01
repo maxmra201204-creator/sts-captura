@@ -1,0 +1,26 @@
+
+Breakpoint 1, capturar () at src/captura.asm:194
+194	        push    rbx
+_start.contado () at src/main.asm:282
+282	        lea     r15, [salida]
+Registros guardados (tabla.n):   4
+Capacidad (tabla.cap):           8
+Lineas con error:                2
+
+Columna id (uint32, 4 bytes c/u):
+0x7ffff7ff60c0:	585498	746604	630861	901522
+
+Columna periodo (uint16: (anio-2000)<<4 | mes):
+0x7ffff7ff60e0:	0x01a3	0x01a3	0x0192	0x01ac
+
+Columna ingresos (int64 en centavos):
+0x7ffff7ff6000:	11852195	12302442
+0x7ffff7ff6010:	13489079	9800000
+
+Columna deducciones (int64 en centavos):
+0x7ffff7ff6040:	26990	3968715
+0x7ffff7ff6050:	3218413	1250050
+
+Errores registrados {linea, codigo}:
+0x4032e4 <errores>:	5	4	6	3
+[Inferior 1 (process 2740) killed]

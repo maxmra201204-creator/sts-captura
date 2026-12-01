@@ -1,0 +1,11 @@
+Smart Tax System - captura de datos numericos
+--------------------------------------------------
+Bytes de entrada                        73,518
+Registros validos                       1,935
+Registros rechazados                    65
+Memoria en columnas (bytes)             58,050
+Bytes por registro: texto / columnas    36 / 30
+Total ingresos                          $149,989,443.27
+Total deducciones                       $24,986,852.74
+Total retenciones                       $2,490,485.23
+Base gravable (ingresos - deducciones)  $125,002,590.53

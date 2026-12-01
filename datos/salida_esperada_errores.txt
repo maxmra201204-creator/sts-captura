@@ -1,0 +1,65 @@
+linea 7: falta un numero o hay un caracter no valido
+linea 32: falta un numero o hay un caracter no valido
+linea 44: falta un numero o hay un caracter no valido
+linea 47: falta un numero o hay un caracter no valido
+linea 55: falta un numero o hay un caracter no valido
+linea 80: falta un numero o hay un caracter no valido
+linea 82: el numero es demasiado grande
+linea 83: falta un numero o hay un caracter no valido
+linea 175: falta un numero o hay un caracter no valido
+linea 181: falta un numero o hay un caracter no valido
+linea 283: periodo no valido (AAAAMM, 2000-2099, mes 01-12)
+linea 284: falta un numero o hay un caracter no valido
+linea 297: falta un numero o hay un caracter no valido
+linea 305: falta un numero o hay un caracter no valido
+linea 311: falta un numero o hay un caracter no valido
+linea 445: el numero es demasiado grande
+linea 475: el numero es demasiado grande
+linea 484: el monto tiene mas de 2 decimales
+linea 509: se esperaban 5 campos
+linea 541: se esperaban 5 campos
+linea 573: el numero es demasiado grande
+linea 597: el numero es demasiado grande
+linea 604: se esperaban 5 campos
+linea 707: falta un numero o hay un caracter no valido
+linea 740: se esperaban 5 campos
+linea 759: falta un numero o hay un caracter no valido
+linea 766: falta un numero o hay un caracter no valido
+linea 775: falta un numero o hay un caracter no valido
+linea 794: falta un numero o hay un caracter no valido
+linea 814: falta un numero o hay un caracter no valido
+linea 829: se esperaban 5 campos
+linea 847: el numero es demasiado grande
+linea 869: se esperaban 5 campos
+linea 902: el numero es demasiado grande
+linea 922: el monto tiene mas de 2 decimales
+linea 927: el monto tiene mas de 2 decimales
+linea 1030: falta un numero o hay un caracter no valido
+linea 1090: el monto tiene mas de 2 decimales
+linea 1106: falta un numero o hay un caracter no valido
+linea 1118: falta un numero o hay un caracter no valido
+linea 1132: falta un numero o hay un caracter no valido
+linea 1185: falta un numero o hay un caracter no valido
+linea 1216: falta un numero o hay un caracter no valido
+linea 1229: falta un numero o hay un caracter no valido
+linea 1232: se esperaban 5 campos
+linea 1243: el monto tiene mas de 2 decimales
+linea 1312: falta un numero o hay un caracter no valido
+linea 1366: el numero es demasiado grande
+linea 1429: falta un numero o hay un caracter no valido
+linea 1448: se esperaban 5 campos
+linea 1461: el monto tiene mas de 2 decimales
+linea 1476: periodo no valido (AAAAMM, 2000-2099, mes 01-12)
+linea 1501: el monto tiene mas de 2 decimales
+linea 1506: falta un numero o hay un caracter no valido
+linea 1532: falta un numero o hay un caracter no valido
+linea 1577: falta un numero o hay un caracter no valido
+linea 1589: falta un numero o hay un caracter no valido
+linea 1616: el monto tiene mas de 2 decimales
+linea 1693: falta un numero o hay un caracter no valido
+linea 1752: falta un numero o hay un caracter no valido
+linea 1765: periodo no valido (AAAAMM, 2000-2099, mes 01-12)
+linea 1766: se esperaban 5 campos
+linea 1841: falta un numero o hay un caracter no valido
+linea 1922: se esperaban 5 campos
+linea 1985: falta un numero o hay un caracter no valido

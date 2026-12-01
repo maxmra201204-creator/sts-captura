@@ -1,0 +1,28 @@
+# docker compose up --build --exit-code-from importador
+# Levanta MySQL 8.4 y ejecuta la captura en ensamblador + importacion a la base.
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: sts
+      MYSQL_USER: sts
+      MYSQL_PASSWORD: sts
+      MYSQL_ROOT_PASSWORD: sts-root
+    # Por TCP (127.0.0.1): durante la inicializacion MySQL corre sin red, asi que
+    # la prueba solo pasa cuando el servidor definitivo ya acepta conexiones.
+    healthcheck:
+      test: ["CMD", "mysql", "-h", "127.0.0.1", "-usts", "-psts", "-e", "SELECT 1"]
+      interval: 5s
+      timeout: 5s
+      start_period: 20s
+      retries: 30
+
+  importador:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_DSN: "mysql:host=db;dbname=sts;charset=utf8mb4"
+      DB_USER: sts
+      DB_PASS: sts
