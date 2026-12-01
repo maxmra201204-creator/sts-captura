@@ -1,0 +1,24 @@
+name: sts-captura
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  probar:
+    runs-on: ubuntu-24.04            # x86-64, mismo entorno que el Dockerfile
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Construir imagen (ensambla y ejecuta make test con SQLite)
+        run: docker build -t sts/captura .
+
+      - name: Captura e importacion a MySQL 8.4 con docker compose
+        run: |
+          docker compose up --build --exit-code-from importador importador > compose.log 2>&1 || (cat compose.log; docker compose logs db | tail -50; exit 1)
+          docker compose logs --no-log-prefix importador > salida_mysql.txt
+          cat salida_mysql.txt
+          diff -u datos/salida_esperada_importacion.txt salida_mysql.txt
+
+      - name: Mediciones (informativas)
+        run: docker run --rm sts/captura make medir
